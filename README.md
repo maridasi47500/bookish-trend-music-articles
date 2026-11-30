@@ -1,5 +1,5 @@
 # README
-
+- ajouter des article dans desmagasine de music/journaux en ligne
 - welcome to trend radar
 - you can add a session a job, newspaper to job, 
 - get articles
